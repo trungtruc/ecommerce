@@ -1,0 +1,142 @@
+########################################
+# Java
+########################################
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+*.orig
+
+########################################
+# Maven
+########################################
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+########################################
+# Gradle
+########################################
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+########################################
+# IDE Settings
+########################################
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+########################################
+# OS Generated
+########################################
+.DS_Store
+Thumbs.db
+
+########################################
+# Logs & Runtime Files
+########################################
+logs/
+*.log
+*.out
+*.pid
+*.seed
+*.pid.lock
+
+########################################
+# Spring Boot Specific
+########################################
+# Config bí mật (nếu không muốn push)
+application-*.yml
+application-*.yaml
+application-*.properties
+application-local.*
+application-dev.*
+application-test.*
+application-prod.*
+
+# Giữ file template config (mẫu)
+!application-example.yml
+!application-example.properties
+
+########################################
+# Environment & Secrets
+########################################
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.der
+*.p12
+*.jks
+
+########################################
+# Uploads & Cache
+########################################
+uploads/
+tmp/
+temp/
+.cache/
+.cache-loader/
+
+########################################
+# Docker
+########################################
+# Build cache
+docker-compose.override.yml
+.docker/
+docker-compose*.override.yml
+
+# Docker build outputs
+**/docker-build/
+**/docker-output/
+
+########################################
+# Test Outputs
+########################################
+test-output/
+surefire-reports/
+failsafe-reports/
+jacoco.exec
+
+########################################
+# Miscellaneous
+########################################
+# Backup files
+*.bak
+*.backup
+
+# Patch files
+*.patch

@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  error:
+    include-stacktrace: never
+    include-message: never
+    whitelabel:
+      enable: false
+spring:
+  datasource:
+    url: jdbc:postgresql://192.125.62.103:5432/ecommerce
+    username: ntt_user
+    password: 123@qaz
+  jpa:
+    hibernate:
+      dll-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  jackson:
+    serialization:
+      fail-on-empty-beans: false
+jwt:
+  secret: od}N*l,1a$5y[OM7[m{vry'AH368&=ipL:ww8JY'=^!I2]v}Hy-(2mz*av?1XBu
+  expiration: 86400000
